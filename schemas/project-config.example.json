@@ -1,0 +1,106 @@
+{
+  "projectName": "Nombre de la Campaña",
+  "projectTitle": "CAMPANA A3",
+  "sourceDir": "C:\\Ruta\\A\\MapasOriginales",
+  "outputDir": "C:\\Ruta\\A\\Mapas_Cortes_A3_Final",
+  "anchorLastFileName": "",
+  "maps": [
+    {
+      "mapNum": 1,
+      "sourceFile": "01_Ejemplo_Mazmorra.jpg",
+      "displayName": "Mazmorra de Ejemplo",
+      "mapFolder": "01_Ejemplo_Mazmorra",
+      "mapType": "Standard",
+      "scaleType": "1:1",
+      "pxPerSquare": 200.0,
+      "scaleNote": "200,00 px/cas. (1 cas. = 5 ft)",
+      "contentBox": {
+        "x0": 60,
+        "y0": 60,
+        "x1": 1940,
+        "y1": 1320
+      },
+      "selectedOption": "C",
+      "strategies": {
+        "A": {
+          "description": "Rejilla horizontal alineada",
+          "mode": "Grid",
+          "orient": "H",
+          "align": "Origin",
+          "dropEmpty": true
+        },
+        "B": {
+          "description": "Rejilla vertical centrada",
+          "mode": "Grid",
+          "orient": "V",
+          "align": "Center",
+          "dropEmpty": true
+        },
+        "C": {
+          "description": "Filas horizontales desfasadas y centradas",
+          "mode": "StaggeredRows",
+          "orient": "H"
+        }
+      },
+      "adjustments": {
+        "shiftAllGridX": 0.0,
+        "shiftAllGridY": 0.0,
+        "shiftSlices": [
+          {
+            "label": "C1",
+            "dxGrid": 0.0,
+            "dyGrid": 0.0
+          }
+        ],
+        "expandLabels": [],
+        "dropLabels": []
+      },
+      "circles": []
+    },
+    {
+      "mapNum": 2,
+      "sourceFile": "02_Ejemplo_Torre_Circulos.jpg",
+      "displayName": "Torre Circular (4 Niveles)",
+      "mapFolder": "02_Ejemplo_Torre_Circulos",
+      "mapType": "MultiLevel",
+      "scaleType": "1:1",
+      "pxPerSquare": 40.0,
+      "scaleNote": "40,00 px/cas. (4 medallones centrados)",
+      "selectedOption": "C",
+      "zones": [
+        {
+          "label": "N1 Base",
+          "x0": 100,
+          "y0": 100,
+          "x1": 520,
+          "y1": 520,
+          "orient": "V",
+          "circle": {
+            "cx": 310,
+            "cy": 310,
+            "r": 210
+          }
+        }
+      ],
+      "adjustments": {
+        "shiftAllGridX": 0.0,
+        "shiftAllGridY": 0.0,
+        "shiftSlices": [],
+        "expandLabels": [],
+        "dropLabels": []
+      }
+    },
+    {
+      "mapNum": 3,
+      "sourceFile": "03_Mapa_Regional_Hex.jpg",
+      "displayName": "Mapa Regional (Hex)",
+      "mapFolder": "03_Mapa_Regional_Hex",
+      "mapType": "HexFitA3",
+      "scaleType": "Hex",
+      "pxPerSquare": 0.0,
+      "scaleNote": "Mapa regional hexagonal - Ajuste A3 V",
+      "fitOrient": "V",
+      "selectedOption": "A"
+    }
+  ]
+}

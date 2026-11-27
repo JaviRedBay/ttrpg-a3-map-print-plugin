@@ -1,0 +1,12 @@
+{
+  "name": "ttrpg-a3-map-print",
+  "displayName": "TTRPG A3 Map Print Studio",
+  "version": "1.0.0",
+  "description": "Flujo completo en español para preparar, auditar, empaquetar e imprimir mapas de rol (D&D/TTRPG) en A3 a escala real 1:1 (200 DPI): análisis de cortes A/B/C, Multi-Mapa, auditoría de oscuridad para cartulina 200g, PDF dúplex sin conflictos, índice rápido y guía visual de montaje.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Analiza esta carpeta de mapas para preparar cortes A3 a escala 1:1 (200 DPI)",
+    "Audita la oscuridad de estos mapas para imprimirlos en cartulina mate de 200 g",
+    "Genera el PDF A3 a doble cara sin conflictos, el índice rápido y la guía visual de montaje"
+  ]
+}

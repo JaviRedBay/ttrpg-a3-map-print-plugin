@@ -1,0 +1,29 @@
+{
+  "workDir": "C:\\Ruta\\A\\Mapas_Cortes_A3_Final",
+  "minGapPx": 40,
+  "pairs": [
+    {
+      "mmIndex": 1,
+      "outputFileName": "MultiMapa_01_de_02.jpg",
+      "targetOrient": "H",
+      "cutAxis": "Y",
+      "cutCoordPx": 1488,
+      "pieceA": {
+        "mapNum": 18,
+        "sourceFile": "Mapa_A.jpg",
+        "fileName": "18_Mapa_A_09_de_09_V.jpg",
+        "etiqueta": "C9",
+        "rotate90": true,
+        "placement": "Top"
+      },
+      "pieceB": {
+        "mapNum": 22,
+        "sourceFile": "Mapa_B.jpg",
+        "fileName": "22_Mapa_B_07_de_10_H.jpg",
+        "etiqueta": "N2-7 H",
+        "rotate90": false,
+        "placement": "Bottom"
+      }
+    }
+  ]
+}

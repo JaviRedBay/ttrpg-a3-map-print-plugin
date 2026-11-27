@@ -1,0 +1,23 @@
+# Temporales de ejecución y pruebas
+_tmp/
+_test_output/
+_compact_guide_build/
+_guide_pages_preview/
+prof_*/
+thumbs/
+*.tmp
+*.log
+
+# Salidas pesadas generadas durante pruebas
+*.pdf
+*.jpg
+*.jpeg
+*.png
+!assets/logo.svg
+!assets/*.svg
+
+# Datos locales de campañas / sistema
+local-config.json
+.DS_Store
+Thumbs.db
+desktop.ini
