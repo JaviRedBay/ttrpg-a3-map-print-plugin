@@ -16,9 +16,9 @@ Coordina de principio a fin el pipeline de preparación de mapas para mesa garan
 2. **Paso 6A — Auditoría preventiva de oscuridad (cartulina 200 g)** (`a3-map-darkness-audit`):
    - Ejecuta [Invoke-DarknessAudit.ps1](../../scripts/Invoke-DarknessAudit.ps1) sobre los originales antes de cortar.
    - Si algún mapa aparece en `ALTO_RIESGO` o `REVISAR`, informa al usuario y pregunta si desea generar una **copia de trabajo aclarada** (`-ApplyLift -LiftOutputDir <copia>`) antes de pasar a cortes.
-3. **Paso 1 — Análisis comparativo de cortes (A/B/C) y ajustes finos** (`a3-map-cut-analysis`):
-   - Ejecuta [Invoke-CutAnalysis.ps1](../../scripts/Invoke-CutAnalysis.ps1) con `-Mode Preview` para generar las láminas comparativas portrait e `INFORME_ANALISIS_CORTES.md`.
-   - **Puerta de aprobación #1:** Espera a que el usuario elija la opción (`A`, `B`, `C`) y cualquier ajuste fino por mapa (`±N` casillas, expandir a A3 completo o eliminar hojas vacías/brújula).
+3. **Paso 1 — Análisis comparativo dinámico de cortes (1–4 opciones) y ajustes finos** (`a3-map-cut-analysis`):
+   - Ejecuta [Invoke-CutAnalysis.ps1](../../scripts/Invoke-CutAnalysis.ps1) con `-Mode Preview -MaxOptions 4` para deduplicar criterios idénticos, generar láminas adaptativas (`1` a `4` opciones) e `INFORME_ANALISIS_CORTES.md`.
+   - **Puerta de aprobación #1:** Espera a que el usuario elija opción (`A..D`), pida ajustes finos (`±N` casillas, expandir a A3 o descartar hojas muertas) o solicite una **nueva sugerencia de corte** (en cuyo caso se regenera solo ese mapa con `-MapNums`).
    - Actualiza `project-config.json` y ejecuta `Invoke-CutAnalysis.ps1 -Mode GenerateFinal` para crear las hojas A3 y `MANIFEST_HOJAS_A3.csv`.
 4. **Paso 2 — Empaquetado Multi-Mapa de cortes parciales** (`a3-map-multimap-pack`):
    - Ejecuta [Invoke-MultiMapPack.ps1](../../scripts/Invoke-MultiMapPack.ps1) con `-Mode Propose`.

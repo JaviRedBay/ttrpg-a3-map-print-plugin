@@ -18,3 +18,12 @@ Principios refinados durante la preparación de campañas reales:
 
 ## 5. Expansión a A3 completo en bordes útiles
 - Si una hoja de borde (`WhitePct` alto) colinda con un pasillo o área que el usuario prefiere no dividir, usa `expandLabels` para extender el recorte desde su línea de inicio hasta cubrir los `3307×2339` o `2339×3307 px` completos a `1:1`.
+
+## 6. Selección dinámica de opciones (1 a 4) y deduplicación
+- No fuerces 3 opciones artificiales: si todos los criterios coinciden geométricamente (tolerancia `±3 px`), fusiona y muestra **1 única opción (`A`)**.
+- Si existen varias estrategias distintas, rankea por `(menos hojas A3 → menor % blanco medio)` y presenta un máximo de `4` (`A`..`D`): `1` panel completo, `2` o `3` apilados en portrait, o rejilla `2×2` para `4`.
+
+## 7. Iteración con nueva sugerencia de corte
+- Una de las respuestas válidas del usuario tras ver el análisis es solicitar una **nueva sugerencia de corte** (p. ej. probar otra orientación, alinear por habitaciones concretas o combinar zonas de otra forma).
+- Añade el criterio nuevo al bloque `strategies` de ese mapa en `project-config.json`, regenera únicamente su lámina con `-Mode Preview -MapNums <num>` y vuelve a pedir confirmación antes de pasar a `-Mode GenerateFinal`.
+

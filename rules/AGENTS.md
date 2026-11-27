@@ -18,7 +18,7 @@ Estas reglas aplican siempre que esté activo el plugin `ttrpg-a3-map-print` al 
 
 ## 3. Puertas obligatorias de aprobación humana
 No saltes al paso siguiente sin aprobación explícita del usuario en estos hitos:
-1. Tras generar las láminas comparativas A/B/C (`Invoke-CutAnalysis.ps1 -Mode Preview`): esperar a que el usuario elija la opción (`A`, `B`, `C`) y cualquier ajuste fino por mapa (`±N` casillas, expandir a A3 completo o descartar hojas vacías/brújula).
+1. Tras generar las láminas comparativas dinámicas (`Invoke-CutAnalysis.ps1 -Mode Preview`, mostrando de `1` a `4` opciones deduplicadas según los criterios óptimos): esperar a que el usuario elija opción (`A..D`), pida ajustes finos (`±N` casillas, expandir a A3 completo o descartar hojas vacías/brújula) o solicite una **nueva sugerencia de corte** (regenerando con `-MapNums`).
 2. Tras proponer el empaquetado Multi-Mapa (`Invoke-MultiMapPack.ps1 -Mode Propose`): esperar confirmación antes de combinar piezas y mover hojas sustituidas a `_HOJAS_REEMPLAZADAS_BACKUP`.
 3. Tras detectar mapas o folios con `ALTO_RIESGO` o `REVISAR` en cartulina de `200 g` (`Invoke-DarknessAudit.ps1`): informar métricas y ofrecer aclarado opcional en copia antes de aplicarlo.
 

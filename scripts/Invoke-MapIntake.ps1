@@ -140,9 +140,10 @@ foreach ($f in $files) {
         }
         selectedOption = $defaultOpt
         strategies     = [ordered]@{
-            A = [ordered]@{ description = 'Rejilla horizontal alineada'; mode = 'Grid'; orient = 'H'; align = 'Origin'; dropEmpty = $true }
-            B = [ordered]@{ description = 'Rejilla vertical centrada'; mode = 'Grid'; orient = 'V'; align = 'Center'; dropEmpty = $true }
+            A = [ordered]@{ description = 'Rejilla H centrada'; mode = 'Grid'; orient = 'H'; align = 'Center'; dropEmpty = $true }
+            B = [ordered]@{ description = 'Rejilla V centrada'; mode = 'Grid'; orient = 'V'; align = 'Center'; dropEmpty = $true }
             C = [ordered]@{ description = 'Filas H desfasadas sin restriccion de alineacion'; mode = 'StaggeredRows'; orient = 'H' }
+            D = [ordered]@{ description = 'Columnas V desfasadas sin restriccion de alineacion'; mode = 'StaggeredCols'; orient = 'V' }
         }
         adjustments    = [ordered]@{
             shiftAllGridX = 0.0
@@ -163,6 +164,7 @@ $cfg = [ordered]@{
     projectTitle       = $ProjectTitle
     sourceDir          = $SourceDir
     outputDir          = $OutputDir
+    maxOptions         = 4
     anchorLastFileName = ''
     maps               = $maps
 }

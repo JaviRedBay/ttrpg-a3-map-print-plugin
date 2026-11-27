@@ -1,4 +1,4 @@
-#Requires -Version 5.1
+﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
 Instala o vincula el plugin ttrpg-a3-map-print-plugin en la carpeta de plugins locales de Antigravity.

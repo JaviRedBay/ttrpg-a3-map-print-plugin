@@ -7,7 +7,7 @@ Plugin nativo para **Antigravity** y suite de automatización en **PowerShell + 
 ```mermaid
 flowchart LR
     S0["0. Ingesta y escala"] --> S6["6. Auditoria oscuridad 200g"]
-    S6 --> S1["1. Cortes A/B/C + Ajustes finos"]
+    S6 --> S1["1. Cortes optimos (1-4 opc.) + Ajustes"]
     S1 --> S2["2. Empaquetado Multi-Mapa"]
     S2 --> S3["3. PDF Duplex A3 (0 conflictos)"]
     S3 --> S4["4. Indice Visual (1 pag A3)"]
@@ -16,7 +16,7 @@ flowchart LR
 ```
 
 1. **Ingesta, calibración de escala y tipos especiales (`a3-map-intake-scale`):** escanea originales en modo solo lectura, calibra `px/casilla` hacia `200 px/casilla`, detecta bordes muertos y clasifica mapas especiales (escala mixta `10ft/5ft`, hexagonales regionales o multi-nivel).
-2. **Análisis comparativo de cortes y ajustes finos (`a3-map-cut-analysis`):** genera láminas visuales comparativas con opciones **A** (estándar), **B** (alternativa/vertical) y **C** (filas o columnas desfasadas sin restricción de alineación + centrado por zona + máscaras circulares), además de aplicar desplazamientos finos `±N` casillas y expansiones a A3 completo.
+2. **Análisis dinámico de cortes y ajustes finos (`a3-map-cut-analysis`):** evalúa estrategias configuradas (estándar, vertical, filas/columnas desfasadas sin restricción de alineación, zonas/medallones), **deduplica cortes idénticos** mostrando entre **1 y 4 opciones únicas** (solo `A` si todos convergen), admite solicitar una **nueva sugerencia de corte** iterativa y aplica desplazamientos finos `±N` casillas o expansiones a A3 completo.
 3. **Empaquetado Multi-Mapa (`a3-map-multimap-pack`):** detecta retales con espacio blanco aprovechable y combina piezas de **mapas distintos** (0° o rotadas 90°) en un mismo A3 con línea de corte gris, respaldo de hojas sustituidas y trazabilidad exacta en `MULTIMAP_PIECES.csv`.
 4. **Auditoría de oscuridad para cartulina mate de 200 g (`a3-map-darkness-audit`):** analiza luminosidad media útil (`NWMean`) y percentiles oscuros (`<35`, `<55`, `<80`) por mapa y por hoja A3, identifica las 3 hojas de prueba ideales para la copistería y ofrece levantamiento suave de sombras sobre copias sin tocar los originales.
 5. **PDF dúplex 1:1 sin conflictos (`a3-map-duplex-pdf`):** separa bloques puros Horizontales (`H+H`) y Verticales (`V+V`), resuelve secuencia sin repeticiones cara/dorso ni consecutivas, genera PDF `/DCTDecode` sin recompresión a `200 DPI` y fija `SECUENCIA_PDF.csv`.

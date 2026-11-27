@@ -3,6 +3,7 @@
   "projectTitle": "CAMPANA A3",
   "sourceDir": "C:\\Ruta\\A\\MapasOriginales",
   "outputDir": "C:\\Ruta\\A\\Mapas_Cortes_A3_Final",
+  "maxOptions": 4,
   "anchorLastFileName": "",
   "maps": [
     {
@@ -40,6 +41,11 @@
           "description": "Filas horizontales desfasadas y centradas",
           "mode": "StaggeredRows",
           "orient": "H"
+        },
+        "D": {
+          "description": "Columnas verticales desfasadas y centradas",
+          "mode": "StaggeredCols",
+          "orient": "V"
         }
       },
       "adjustments": {
