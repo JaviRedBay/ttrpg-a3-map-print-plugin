@@ -26,7 +26,7 @@ flowchart LR
 
 - **Windows PowerShell 5.1+** (incluido en Windows 10/11) y **.NET Framework `System.Drawing`**.
 - **Microsoft Edge** o **Google Chrome** instalado (para convertir los HTML A3 vectoriales de índice y montaje a PDF).
-- **Git** (`git --version`) si se va a versionar o subir a GitHub.
+- **Git** (`git --version`) si se va a clonar desde GitHub.
 
 ## Estructura del repositorio
 
@@ -36,19 +36,20 @@ flowchart LR
 - `scripts/` — 8 scripts PowerShell paramétricos sin rutas de campañas incrustadas.
 - `schemas/` — Plantillas JSON (`project-config.example.json`, `multimap-plan.example.json`).
 - `install-local.ps1` — Script para vincular o copiar el plugin en `%USERPROFILE%\.gemini\config\plugins\`.
+- `LICENSE` — Licencia MIT.
 
-## Instalación local en Antigravity
+## Instalación en Antigravity
+
+Clona el repositorio y ejecuta el instalador local:
 
 ```powershell
+git clone https://github.com/JaviRedBay/ttrpg-a3-map-print-plugin.git
+cd ttrpg-a3-map-print-plugin
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install-local.ps1
 ```
 
 Tras instalarlo, Antigravity cargará automáticamente las reglas y las 8 skills desde la siguiente conversación.
 
-## Subida a GitHub
+## Licencia
 
-```powershell
-cd <RUTA_LOCAL>\ttrpg-a3-map-print-plugin
-git remote add origin https://github.com/<TU_USUARIO>/ttrpg-a3-map-print-plugin.git
-git push -u origin main
-```
+Distribuido bajo la licencia [MIT](LICENSE).
